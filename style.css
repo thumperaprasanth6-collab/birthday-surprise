@@ -1,0 +1,248 @@
+
+/* ===== GENERAL SETTINGS ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #ffe4ec, #f3e5f5, #fff1df);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ===== PIN LOCK SCREEN ===== */
+
+.container {
+    background: white;
+    padding: 35px;
+    margin: 100px auto;
+    width: 90%;
+    max-width: 350px;
+    border-radius: 25px;
+    box-shadow: 0 5px 20px #e8b8d0;
+    position: relative;
+    z-index: 2;
+}
+
+.container h1 {
+    color: #d66b9c;
+}
+
+.container p {
+    color: #75445a;
+}
+
+input {
+    padding: 12px;
+    border: 2px solid pink;
+    border-radius: 12px;
+    width: 100%;
+    margin: 10px 0;
+}
+
+button {
+    padding: 12px 20px;
+    background: #f3a6c8;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    color: white;
+    font-size: 16px;
+}
+
+/* ===== HIDE CONTENT BEFORE PIN ===== */
+
+#lockScreen[hidden],
+#surpriseContent[hidden],
+#secretMessage[hidden] {
+    display: none !important;
+}
+
+/* ===== SURPRISE PAGE ===== */
+
+#surpriseContent {
+    position: relative;
+    isolation: isolate;
+    min-height: 100vh;
+    padding: 20px 0;
+}
+
+/* ===== FULL SCREEN BACKGROUND VIDEO ===== */
+
+#bgVideo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    pointer-events: none;
+}
+
+#surpriseContent > section {
+    position: relative;
+    z-index: 1;
+}
+
+/* ===== BIRTHDAY SECTIONS ===== */
+
+.final-surprise,
+.gallery,
+.birthday-wishes,
+.special-wish {
+    position: relative;
+    z-index: 1;
+    padding: 40px 20px;
+    margin: 25px 15px;
+    border-radius: 20px;
+    background: rgba(255, 240, 245, 0.65);
+    backdrop-filter: blur(3px);
+}
+
+/* ===== HEADINGS ===== */
+
+h1 {
+    color: #e75480;
+}
+
+h2 {
+    color: #c44569;
+}
+
+p {
+    color: #555;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* ===== PHOTO GALLERY ===== */
+
+.gallery h1 {
+    font-size: 30px;
+}
+
+.photo-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.photo-container img {
+    width: 220px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #0002;
+}
+
+/* ===== BIRTHDAY WISHES ===== */
+
+.birthday-wishes p {
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.hearts {
+    font-size: 30px;
+    animation: heartbeat 1s infinite;
+}
+
+@keyframes heartbeat {
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+/* ===== SPECIAL BIRTHDAY CARD ===== */
+
+.birthday-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 35px 25px;
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 25px;
+    box-shadow: 0 8px 30px #e7548030;
+}
+
+.top-heart {
+    font-size: 45px;
+}
+
+.birthday-card h1 {
+    font-size: 38px;
+}
+
+.birthday-card h2 {
+    font-size: 27px;
+}
+
+.cake {
+    font-size: 65px;
+    margin: 20px;
+}
+
+.birthday-card h3 {
+    color: #e75480;
+}
+
+.bottom-hearts {
+    font-size: 28px;
+    margin-top: 20px;
+}
+
+/* ===== FINAL SECRET SURPRISE ===== */
+
+.final-surprise button {
+    background: #e75480;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 30px;
+    margin: 20px;
+}
+
+.final-surprise button:hover {
+    background: #c44569;
+    transform: scale(1.05);
+}
+
+#secretMessage {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 25px;
+    border-radius: 20px;
+    margin-top: 25px;
+}
+
+.secret-heart {
+    font-size: 40px;
+    margin: 20px;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+
+@media (max-width: 600px) {
+
+    .container {
+        margin: 80px auto;
+    }
+
+    .photo-container img {
+        width: 90%;
+        height: auto;
+    }
+
+    .birthday-card h1 {
+        font-size: 30px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+}

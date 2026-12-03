@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise 🌸</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<audio id="bgMusic" loop>
+    <source src="music/birthday-song.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+<body>
+<video autoplay muted loop playsinline id="bgVideo">
+    <source src="videos/birthday.mp4" type="video/mp4">
+</video>
+    <!-- PIN LOCK SCREEN -->
+    <div class="container" id="lockScreen">
+
+        <h1>🌸 A Special Surprise 🌸</h1>
+        <p>Enter Your Secret PIN 💗</p>
+
+        <input type="password" id="pin" placeholder="Enter PIN">
+
+        <button onclick="checkPin()">Unlock ❤️</button>
+
+        <p id="message"></p>
+
+    </div>
+
+    <!-- ALL BIRTHDAY CONTENT HIDDEN UNTIL PIN -->
+    <div id="surpriseContent" hidden>
+
+       
+
+        <!-- FINAL SECRET SURPRISE -->
+        <section class="final-surprise">
+
+            <h1>One Last Surprise! 🎁</h1>
+
+            <p>I have something special for you, Niharika ❤️</p>
+
+            <button onclick="revealSecret()">
+                Click Here for Your Surprise 💝
+            </button>
+
+            <div id="secretMessage" hidden>
+
+                <h2>Dear Niharika Reddy ❤️</h2>
+
+                <div class="secret-heart">💖</div>
+
+                <p>
+                    You are a beautiful part of my life.
+                    Your smile makes every moment special.
+                    I hope your life is always filled with
+                    happiness, love and beautiful memories.
+                </p>
+
+                <h2>Keep Smiling Always! 🥰</h2>
+
+                <h1>Happy Birthday Niharika! 🎂</h1>
+
+                <div class="secret-heart">💕 💗 💝 💕</div>
+
+            </div>
+
+        </section>
+
+        <!-- PHOTO GALLERY -->
+        <section class="gallery">
+
+            <h1>Our Beautiful Memories ❤️</h1>
+            <p>Every picture has a special memory!</p>
+
+            <div class="photo-container">
+                <img src="images/photo1.jpg.jpeg" alt="Memory 1">
+                <img src="images/photo2.jpg.jpeg" alt="Memory 2">
+                <img src="images/photo3.jpg.jpeg" alt="Memory 3">
+            </div>
+
+        </section>
+
+        <!-- BIRTHDAY WISHES -->
+        <section class="birthday-wishes">
+
+            <h1>🎂 Happy Birthday! 🎉</h1>
+            <h2>To My Special Person ❤️</h2>
+
+            <p>
+                You are one of the most beautiful parts
+                of my life. May your day be filled with
+                happiness, love and endless smiles.
+
+                Happy birthday to the most beautiful girl
+                in the world. Yes, I checked.
+
+                Happy birthday to my favorite person in
+                the world. I'm so glad you were born.
+                💗
+            </p>
+
+            <h2>Stay Happy Always! 💗</h2>
+
+            <div class="hearts">💖 💕 💗 💝 💓</div>
+
+        </section>
+
+        <!-- SPECIAL WISH -->
+        <section class="special-wish">
+
+            <div class="birthday-card">
+
+                <div class="top-heart">💗</div>
+
+                <h1>Happy Birthday!</h1>
+                <h2>Niharika Reddy ❤️</h2>
+
+                <div class="cake">🎂</div>
+
+                <p>Dear Niharika,</p>
+
+                <p>
+                    Today is your special day!
+                    I wish your life is always filled
+                    with happiness, beautiful memories,
+                    endless smiles and lots of love.
+                </p>
+
+                <p>
+                    May all your dreams come true.
+                    Keep smiling and stay the same
+                    beautiful person you are.
+                </p>
+
+                <h3>Once Again, Happy Birthday! 💝</h3>
+
+                <div class="bottom-hearts">
+                    💕 💖 💗 💓 💞
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
